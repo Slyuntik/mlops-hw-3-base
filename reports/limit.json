@@ -1,0 +1,21 @@
+{
+  "state": "error",
+  "trace": {
+    "id": "e3f6160d-2118-4f41-9b2a-5123ad738cd8",
+    "ms": 6.72,
+    "llm": [],
+    "code": "02b01f4e6a2c64ad",
+    "error": "tool limit",
+    "index": "28e7f563b60e",
+    "scope": [
+      "aurora",
+      "user"
+    ],
+    "tools": [],
+    "config": "baseline",
+    "memory": [],
+    "first_ms": null,
+    "memory_ms": 0.7,
+    "history_ms": 0.56
+  }
+}

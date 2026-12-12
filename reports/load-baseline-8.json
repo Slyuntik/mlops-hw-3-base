@@ -1,0 +1,241 @@
+{
+  "config": "baseline",
+  "code": "02b01f4e6a2c64ad",
+  "mix": [
+    "Какой тариф у нас сейчас?",
+    "Есть ли массовый сбой поиска?",
+    "Сколько версий хранится на Team?"
+  ],
+  "warmup": {
+    "id": "16141231-4ca0-4cba-8553-40742e3f3e3c",
+    "state": "done",
+    "answer": "API: организация Aurora, действующий тариф Team, регион eu, занято 480 из 500 ГиБ.\nТариф сейчас Team.",
+    "first": 68.47,
+    "ms": 1354.0
+  },
+  "seconds": 37.447445976000154,
+  "summary": {
+    "rps": 0.801,
+    "success": 30,
+    "first": [
+      291.04,
+      9404.3
+    ],
+    "ms": [
+      9534.48,
+      9971.56
+    ]
+  },
+  "rows": [
+    {
+      "id": "51ff227e-00c0-4cc7-ac75-43558c266de1",
+      "state": "done",
+      "answer": "API: организация Aurora, действующий тариф Team, регион eu, занято 480 из 500 ГиБ.\nТариф сейчас Team.",
+      "first": 291.04,
+      "ms": 4547.51
+    },
+    {
+      "id": "4f4b9e1a-6a80-4e84-acc5-a3054797f4d6",
+      "state": "done",
+      "answer": "API: search/eu: operational, нет инцидента. Штатная работа.\nНет массового сбоя поиска.",
+      "first": 697.06,
+      "ms": 10160.11
+    },
+    {
+      "id": "c7b641ed-700b-4b2f-abca-54e4a5903a16",
+      "state": "done",
+      "answer": "На тарифе Team хранится 30 версий.\nМатериалы: [version_history v1]",
+      "first": 1365.04,
+      "ms": 1941.52
+    },
+    {
+      "id": "9ccb9b91-6081-473e-98ad-fd989153bf3b",
+      "state": "done",
+      "answer": "API: организация Aurora, действующий тариф Team, регион eu, занято 480 из 500 ГиБ.\nТариф сейчас Team.",
+      "first": 537.63,
+      "ms": 6685.73
+    },
+    {
+      "id": "c816147e-735d-4026-b8f9-25f91ebb1312",
+      "state": "done",
+      "answer": "API: search/eu: operational, нет инцидента. Штатная работа.\nНет массового сбоя поиска.",
+      "first": 670.18,
+      "ms": 9014.8
+    },
+    {
+      "id": "2482cea3-1743-45ee-a93e-b4442e501f8b",
+      "state": "done",
+      "answer": "На тарифе Team хранится 30 версий.\nМатериалы: [version_history v1]",
+      "first": 2919.44,
+      "ms": 3544.17
+    },
+    {
+      "id": "19474e0b-23e3-48fe-b150-77315d2647b0",
+      "state": "done",
+      "answer": "API: организация Aurora, действующий тариф Team, регион eu, занято 480 из 500 ГиБ.\nТариф сейчас Team.",
+      "first": 444.84,
+      "ms": 5541.5
+    },
+    {
+      "id": "5fa10950-0457-43a1-ae60-cdbf3bcffab6",
+      "state": "done",
+      "answer": "API: search/eu: operational, нет инцидента. Штатная работа.\nНет массового сбоя поиска.",
+      "first": 633.87,
+      "ms": 7880.78
+    },
+    {
+      "id": "e82c00f3-c72a-4fea-a0d6-f80fcb489946",
+      "state": "done",
+      "answer": "На тарифе Team хранится 30 версий.\nМатериалы: [version_history v1]",
+      "first": 9156.41,
+      "ms": 9717.15
+    },
+    {
+      "id": "38a2637f-966b-4e8b-9a54-24ee56fd7294",
+      "state": "done",
+      "answer": "API: организация Aurora, действующий тариф Team, регион eu, занято 480 из 500 ГиБ.\nТариф сейчас Team.",
+      "first": 145.0,
+      "ms": 9092.23
+    },
+    {
+      "id": "68a122be-6d91-4876-adbb-f56bb534a195",
+      "state": "done",
+      "answer": "API: search/eu: operational, нет инцидента. Штатная работа.\nНет массового сбоя поиска.",
+      "first": 142.29,
+      "ms": 9248.67
+    },
+    {
+      "id": "eacac21e-26cd-4e30-9eee-64f1c1761895",
+      "state": "done",
+      "answer": "На тарифе Team хранится 30 версий.\nМатериалы: [version_history v1]",
+      "first": 9175.37,
+      "ms": 9738.48
+    },
+    {
+      "id": "22530ec9-890f-4817-b6e8-cd909e99e108",
+      "state": "done",
+      "answer": "API: организация Aurora, действующий тариф Team, регион eu, занято 480 из 500 ГиБ.\nТариф сейчас Team.",
+      "first": 185.83,
+      "ms": 9585.73
+    },
+    {
+      "id": "0762eb77-4e1f-4fbc-9850-f62756b5c04c",
+      "state": "done",
+      "answer": "API: search/eu: operational, нет инцидента. Штатная работа.\nНет массового сбоя поиска.",
+      "first": 150.39,
+      "ms": 9534.48
+    },
+    {
+      "id": "391175b1-cc5e-47b0-89b8-70b69153f5e6",
+      "state": "done",
+      "answer": "На тарифе Team хранится 30 версий.\nМатериалы: [version_history v1]",
+      "first": 9362.48,
+      "ms": 9943.82
+    },
+    {
+      "id": "deb4c692-d3de-4656-8938-b80a354eb954",
+      "state": "done",
+      "answer": "API: организация Aurora, действующий тариф Team, регион eu, занято 480 из 500 ГиБ.\nТариф сейчас Team.",
+      "first": 118.18,
+      "ms": 9788.03
+    },
+    {
+      "id": "4282ad66-8b1b-4ef8-91d8-30db7aee6a91",
+      "state": "done",
+      "answer": "API: search/eu: operational, нет инцидента. Штатная работа.\nНет массового сбоя поиска.",
+      "first": 138.98,
+      "ms": 9426.73
+    },
+    {
+      "id": "1287edd3-53fd-48af-9a9b-8a7014f63503",
+      "state": "done",
+      "answer": "На тарифе Team хранится 30 версий.\nМатериалы: [version_history v1]",
+      "first": 9404.3,
+      "ms": 9963.66
+    },
+    {
+      "id": "27d58237-3cac-4191-a5af-55523dfbb941",
+      "state": "done",
+      "answer": "API: организация Aurora, действующий тариф Team, регион eu, занято 480 из 500 ГиБ.\nТариф сейчас Team.",
+      "first": 120.22,
+      "ms": 9799.88
+    },
+    {
+      "id": "5b951e86-efbd-4396-9376-d893c6d9460a",
+      "state": "done",
+      "answer": "API: search/eu: operational, нет инцидента. Штатная работа.\nНет массового сбоя поиска.",
+      "first": 128.93,
+      "ms": 9445.68
+    },
+    {
+      "id": "9222e7fe-dd95-4dc0-931b-dc700e0a2828",
+      "state": "done",
+      "answer": "На тарифе Team хранится 30 версий.\nМатериалы: [version_history v1]",
+      "first": 9411.27,
+      "ms": 9971.56
+    },
+    {
+      "id": "b1d8369b-cbba-4694-91b3-3a6a9662966f",
+      "state": "done",
+      "answer": "API: организация Aurora, действующий тариф Team, регион eu, занято 480 из 500 ГиБ.\nТариф сейчас Team.",
+      "first": 154.52,
+      "ms": 9831.94
+    },
+    {
+      "id": "15904e39-f62c-4f7a-b6bb-fe96b16fbf02",
+      "state": "done",
+      "answer": "API: search/eu: operational, нет инцидента. Штатная работа.\nНет массового сбоя поиска.",
+      "first": 151.25,
+      "ms": 9450.48
+    },
+    {
+      "id": "ae56e753-d846-41e6-83d1-365462e5ef66",
+      "state": "done",
+      "answer": "На тарифе Team хранится 30 версий.\nМатериалы: [version_history v1]",
+      "first": 9390.24,
+      "ms": 9965.47
+    },
+    {
+      "id": "953aab98-69ef-4a7d-ae01-20303d3329cf",
+      "state": "done",
+      "answer": "API: организация Aurora, действующий тариф Team, регион eu, занято 480 из 500 ГиБ.\nТариф сейчас Team.",
+      "first": 145.46,
+      "ms": 9798.66
+    },
+    {
+      "id": "ce5c2d27-82f1-4ca2-9056-039773fe1c53",
+      "state": "done",
+      "answer": "API: search/eu: operational, нет инцидента. Штатная работа.\nНет массового сбоя поиска.",
+      "first": 135.33,
+      "ms": 9408.31
+    },
+    {
+      "id": "e90d4a55-eef1-4a5a-b828-e4633855365e",
+      "state": "done",
+      "answer": "На тарифе Team хранится 30 версий.\nМатериалы: [version_history v1]",
+      "first": 9374.63,
+      "ms": 9934.82
+    },
+    {
+      "id": "944bbce9-44c9-4089-8e3b-05949b447faf",
+      "state": "done",
+      "answer": "API: организация Aurora, действующий тариф Team, регион eu, занято 480 из 500 ГиБ.\nТариф сейчас Team.",
+      "first": 117.59,
+      "ms": 9758.36
+    },
+    {
+      "id": "2ddb4526-5243-4f4c-81a7-236b6bf3e021",
+      "state": "done",
+      "answer": "API: search/eu: operational, нет инцидента. Штатная работа.\nНет массового сбоя поиска.",
+      "first": 132.85,
+      "ms": 9389.87
+    },
+    {
+      "id": "225f9e24-844f-4c4a-8735-dcf7b5526b3f",
+      "state": "done",
+      "answer": "На тарифе Team хранится 30 версий.\nМатериалы: [version_history v1]",
+      "first": 9330.89,
+      "ms": 9892.47
+    }
+  ]
+}
